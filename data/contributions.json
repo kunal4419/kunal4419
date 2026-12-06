@@ -1,22 +1,22 @@
 {
   "username": "kunal4419",
-  "generated_at": "2026-12-05T05:36:50Z",
+  "generated_at": "2026-12-06T05:16:34Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 498,
-  "active_days": 170,
+  "total_contributions": 491,
+  "active_days": 169,
   "avg_per_active_day": 2.9,
   "current_streak": {
-    "length": 61,
+    "length": 62,
     "start": "2026-10-05",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "longest_streak": {
-    "length": 61,
+    "length": 62,
     "start": "2026-10-05",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "best_day": {
     "date": "2026-11-21",
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 3
-    },
-    {
       "month": "2025-12",
-      "total": 19
+      "total": 14
     },
     {
       "month": "2026-01",
@@ -77,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 6
+      "total": 7
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-01",
-      "count": 5,
-      "level": 2
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1933,6 +1894,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
